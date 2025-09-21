@@ -1,0 +1,38 @@
+Resultados da Simulação de Monte Carlo (RSS)
+--------------------------------------------------
+Modelo: Media
+  Media: 5017835.1334
+  Desvio-Padrao: 294617.7580
+  Maior Valor: 5911718.7201
+  Menor Valor: 4045974.3161
+
+Modelo: MQO Tradicional
+  Media: 358127.6152
+  Desvio-Padrao: 76442.3408
+  Maior Valor: 594565.2772
+  Menor Valor: 190219.4880
+
+Modelo: MQO Regularizado (lambda=0.25)
+  Media: 358125.7441
+  Desvio-Padrao: 76427.0187
+  Maior Valor: 594521.0447
+  Menor Valor: 190239.4248
+
+Modelo: MQO Regularizado (lambda=0.5)
+  Media: 358123.8906
+  Desvio-Padrao: 76411.7015
+  Maior Valor: 594476.8394
+  Menor Valor: 190259.3718
+
+Modelo: MQO Regularizado (lambda=0.75)
+  Media: 358122.0546
+  Desvio-Padrao: 76396.3890
+  Maior Valor: 594432.6613
+  Menor Valor: 190279.3289
+
+Modelo: MQO Regularizado (lambda=1.0)
+  Media: 358120.2363
+  Desvio-Padrao: 76381.0813
+  Maior Valor: 594388.5105
+  Menor Valor: 190299.2962
+
